@@ -1,0 +1,21 @@
+/* 1-mashq */
+div {
+    overflow: hidden;
+}
+/* 2-mashq */
+div {
+    overflow: scroll;
+}
+/* 3-mashq */
+img {
+    opacity: 0.5;
+}
+/* 4-mashq */
+button {
+    cursor: pointer;
+}
+/* 5-mashq */
+.box {
+    position: relative;
+    z-index: 10;
+}
